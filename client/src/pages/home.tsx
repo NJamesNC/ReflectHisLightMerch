@@ -7,7 +7,7 @@ export default function Home() {
       {/* Navigation - Minimal */}
       <nav className="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 md:px-12 flex justify-between items-center">
         <div className="w-12 h-12 md:w-16 md:h-16">
-          <img src="/assets/logo.png" alt="Reflect His Light" className="w-full h-full object-contain" />
+          <img src="/assets/logo-full.jpg" alt="Reflect His Light" className="w-full h-full object-contain" />
         </div>
         <a 
           href="https://www.etsy.com/shop/ReflectHisLightMerch" 
@@ -35,7 +35,7 @@ export default function Home() {
         <div className="relative z-10 container px-4 text-center space-y-8 animate-in fade-in zoom-in duration-1000 flex flex-col items-center">
           <div className="w-full max-w-2xl mx-auto">
             <img 
-              src="/assets/logo.png" 
+              src="/assets/logo-full.jpg" 
               alt="Reflect His Light" 
               className="w-full h-auto object-contain drop-shadow-2xl"
             />
@@ -63,7 +63,7 @@ export default function Home() {
           
           {/* Category 1 */}
           <CategoryCard 
-            image="/assets/cat-streetwear.png"
+            image="/assets/streetwear.png"
             title="Christian Streetwear"
             description="Bold designs for everyday witness"
             link="https://www.etsy.com/shop/ReflectHisLightMerch"
@@ -71,15 +71,15 @@ export default function Home() {
 
           {/* Category 2 */}
           <CategoryCard 
-            image="/assets/cat-cross.png"
-            title="Handcrafted Crosses"
+            image="/assets/wall-art.png"
+            title="Wall Art"
             description="Artisan woodwork for your home"
             link="https://www.etsy.com/shop/ReflectHisLightMerch"
           />
 
           {/* Category 3 */}
           <CategoryCard 
-            image="/assets/cat-journal.png"
+            image="/assets/journals.jpg"
             title="Faith Journals"
             description="Tools for your daily walk"
             link="https://www.etsy.com/shop/ReflectHisLightMerch"
