@@ -6,11 +6,11 @@ export default function Home() {
     <div className="min-h-screen flex flex-col">
       {/* Navigation - Minimal */}
       <nav className="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 md:px-12 flex justify-between items-center">
-        <div className="text-white font-heading font-bold text-xl tracking-wider uppercase">
-          RHLM
+        <div className="w-12 h-12 md:w-16 md:h-16">
+          <img src="/assets/logo.png" alt="Reflect His Light" className="w-full h-full object-contain" />
         </div>
         <a 
-          href="https://www.etsy.com" 
+          href="https://www.etsy.com/shop/ReflectHisLightMerch" 
           target="_blank" 
           rel="noopener noreferrer"
           className="text-white font-heading text-sm uppercase tracking-widest hover:underline decoration-1 underline-offset-4"
@@ -32,11 +32,15 @@ export default function Home() {
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 container px-4 text-center space-y-8 animate-in fade-in zoom-in duration-1000">
-          <h1 className="text-5xl md:text-7xl lg:text-9xl font-heading font-bold uppercase tracking-tight text-white leading-none">
-            Reflect<br />His Light
-          </h1>
-          <p className="text-lg md:text-xl text-muted-foreground font-sans max-w-lg mx-auto tracking-wide">
+        <div className="relative z-10 container px-4 text-center space-y-8 animate-in fade-in zoom-in duration-1000 flex flex-col items-center">
+          <div className="w-full max-w-2xl mx-auto">
+            <img 
+              src="/assets/logo.png" 
+              alt="Reflect His Light" 
+              className="w-full h-auto object-contain drop-shadow-2xl"
+            />
+          </div>
+          <p className="text-lg md:text-xl text-muted-foreground font-sans max-w-lg mx-auto tracking-wide pt-4">
             Faith-based Streetwear, Decor, & Resources.
           </p>
           <div className="pt-4">
@@ -45,7 +49,7 @@ export default function Home() {
               size="lg" 
               className="bg-white text-black hover:bg-neutral-200 rounded-none px-8 py-6 font-heading uppercase tracking-widest text-lg"
             >
-              <a href="https://www.etsy.com" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.etsy.com/shop/ReflectHisLightMerch" target="_blank" rel="noopener noreferrer">
                 Shop The Collection
               </a>
             </Button>
@@ -62,7 +66,7 @@ export default function Home() {
             image="/assets/cat-streetwear.png"
             title="Christian Streetwear"
             description="Bold designs for everyday witness"
-            link="#"
+            link="https://www.etsy.com/shop/ReflectHisLightMerch"
           />
 
           {/* Category 2 */}
@@ -70,7 +74,7 @@ export default function Home() {
             image="/assets/cat-cross.png"
             title="Handcrafted Crosses"
             description="Artisan woodwork for your home"
-            link="#"
+            link="https://www.etsy.com/shop/ReflectHisLightMerch"
           />
 
           {/* Category 3 */}
@@ -78,7 +82,7 @@ export default function Home() {
             image="/assets/cat-journal.png"
             title="Faith Journals"
             description="Tools for your daily walk"
-            link="#"
+            link="https://www.etsy.com/shop/ReflectHisLightMerch"
           />
 
         </div>
