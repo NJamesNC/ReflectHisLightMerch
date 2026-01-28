@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 
 export default function Home() {
   return (
@@ -40,6 +41,22 @@ export default function Home() {
               className="w-full h-auto object-contain drop-shadow-2xl"
             />
           </div>
+
+          {/* Newsletter Signup */}
+          <div className="w-full max-w-md mx-auto flex flex-col sm:flex-row gap-3 items-center justify-center pt-2 pb-4">
+            <Input 
+              type="email" 
+              placeholder="Enter your email" 
+              className="bg-black/40 border-white/20 text-white placeholder:text-white/50 h-12 text-base rounded-none focus-visible:ring-white/30"
+            />
+            <Button 
+              size="lg" 
+              className="w-full sm:w-auto h-12 px-8 font-heading uppercase tracking-widest bg-white text-black hover:bg-neutral-200 rounded-none shrink-0"
+            >
+              Join
+            </Button>
+          </div>
+
           <p className="text-lg md:text-xl text-muted-foreground font-sans max-w-lg mx-auto tracking-wide pt-4">
             Faith-based Streetwear, Decor, & Resources.
           </p>
