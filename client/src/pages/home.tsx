@@ -6,11 +6,11 @@ export default function Home() {
     <div className="min-h-screen flex flex-col">
       {/* Navigation - Minimal */}
       <nav className="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 md:px-12 flex justify-between items-center">
-        <div className="w-32">
-          <img src="/logo.svg" alt="Reflect His Light Merch" className="w-full h-auto text-white filter brightness-0 invert" />
+        <div className="text-white font-heading font-bold text-xl tracking-wider uppercase">
+          RHLM
         </div>
         <a 
-          href="https://www.etsy.com/shop/ReflectHisLightMerch" 
+          href="https://www.etsy.com" 
           target="_blank" 
           rel="noopener noreferrer"
           className="text-white font-heading text-sm uppercase tracking-widest hover:underline decoration-1 underline-offset-4"
@@ -43,9 +43,9 @@ export default function Home() {
             <Button 
               asChild 
               size="lg" 
-              className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none px-8 py-6 font-heading uppercase tracking-widest text-lg"
+              className="bg-white text-black hover:bg-neutral-200 rounded-none px-8 py-6 font-heading uppercase tracking-widest text-lg"
             >
-              <a href="https://www.etsy.com/shop/ReflectHisLightMerch" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.etsy.com" target="_blank" rel="noopener noreferrer">
                 Shop The Collection
               </a>
             </Button>
@@ -62,7 +62,7 @@ export default function Home() {
             image="/assets/cat-streetwear.png"
             title="Christian Streetwear"
             description="Bold designs for everyday witness"
-            link="https://www.etsy.com/shop/ReflectHisLightMerch"
+            link="#"
           />
 
           {/* Category 2 */}
@@ -70,7 +70,7 @@ export default function Home() {
             image="/assets/cat-cross.png"
             title="Handcrafted Crosses"
             description="Artisan woodwork for your home"
-            link="https://www.etsy.com/shop/ReflectHisLightMerch"
+            link="#"
           />
 
           {/* Category 3 */}
@@ -78,7 +78,7 @@ export default function Home() {
             image="/assets/cat-journal.png"
             title="Faith Journals"
             description="Tools for your daily walk"
-            link="https://www.etsy.com/shop/ReflectHisLightMerch"
+            link="#"
           />
 
         </div>
