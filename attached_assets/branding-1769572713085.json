@@ -1,0 +1,121 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Arial",
+      "count": 180
+    },
+    {
+      "family": "Graphik Webfont",
+      "count": 159
+    },
+    {
+      "family": "-apple-system",
+      "count": 159
+    },
+    {
+      "family": "Helvetica Neue",
+      "count": 159
+    },
+    {
+      "family": "Droid Sans",
+      "count": 159
+    },
+    {
+      "family": "sans-serif",
+      "count": 159
+    }
+  ],
+  "colors": {
+    "primary": "#2638C0",
+    "accent": "#FFA300",
+    "background": "#FFFFFF",
+    "textPrimary": "#222222",
+    "link": "#FFA300"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Graphik Webfont",
+      "heading": "Graphik Webfont"
+    },
+    "fontStacks": {
+      "body": [
+        "Graphik Webfont",
+        "-apple-system",
+        "Helvetica Neue",
+        "Droid Sans",
+        "Arial",
+        "sans-serif"
+      ],
+      "heading": [
+        "Graphik Webfont",
+        "-apple-system",
+        "Helvetica Neue",
+        "Droid Sans",
+        "Arial",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Graphik Webfont",
+        "-apple-system",
+        "Helvetica Neue",
+        "Droid Sans",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "27.01px",
+      "h2": "27.01px",
+      "body": "12.99px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "3px"
+  },
+  "components": {
+    "input": {
+      "background": "transparent",
+      "textColor": "#222222",
+      "borderColor": "#222222",
+      "borderRadius": "24px",
+      "borderRadiusCorners": {
+        "topLeft": "24px",
+        "topRight": "0px",
+        "bottomRight": "0px",
+        "bottomLeft": "24px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.svg",
+    "favicon": "https://www.etsy.com/favicon.ico?v1",
+    "ogImage": "https://i.etsystatic.com/62357073/r/isla/dff66a/80825469/isla_500x500.80825469_pph17y9t.jpg"
+  },
+  "__framework_hints": [],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Strong indicators: in header, header location, visible, top-left position, src contains logo, reasonable size, SVG format. Score: 83 (clear winner by 24 points)",
+    "confidence": 0.9
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "confidence": 0
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0,
+    "overall": 0
+  }
+}
