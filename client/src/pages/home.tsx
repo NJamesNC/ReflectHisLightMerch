@@ -43,19 +43,42 @@ export default function Home() {
           </div>
 
           {/* Newsletter Signup */}
-          <div className="w-full max-w-md mx-auto flex flex-col sm:flex-row gap-3 items-center justify-center pt-2 pb-4">
-            <Input 
-              type="email" 
-              placeholder="Enter your email" 
-              className="bg-black/40 border-white/20 text-white placeholder:text-white/50 h-12 text-base rounded-none focus-visible:ring-white/30"
-            />
-            <Button 
-              size="lg" 
-              className="w-full sm:w-auto h-12 px-8 font-heading uppercase tracking-widest bg-white text-black hover:bg-neutral-200 rounded-none shrink-0"
-            >
-              Join
-            </Button>
-          </div>
+          <form
+            action="https://formsubmit.co/ReflectHisLightMerch@gmail.com"
+            method="POST"
+            className="w-full max-w-md mx-auto"
+          >
+            <div className="flex flex-col sm:flex-row gap-3 items-center justify-center pt-2">
+              <Input
+                data-testid="input-newsletter-email"
+                type="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+                className="bg-black/40 border-white/20 text-white placeholder:text-white/50 h-12 text-base rounded-none focus-visible:ring-white/30"
+              />
+              <Button
+                data-testid="button-newsletter-subscribe"
+                type="submit"
+                size="lg"
+                className="w-full sm:w-auto h-12 px-8 font-heading uppercase tracking-widest bg-white text-black hover:bg-neutral-200 rounded-none shrink-0"
+              >
+                Subscribe
+              </Button>
+            </div>
+
+            <div className="pt-3 pb-4 flex items-center justify-center">
+              <a
+                data-testid="link-instagram-claim-code"
+                href="https://www.instagram.com/ReflectHisLightMerch/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs sm:text-sm font-sans text-white/70 hover:text-white underline underline-offset-4 decoration-white/30 hover:decoration-white/60 transition-colors"
+              >
+                Or claim your code on Instagram 📸
+              </a>
+            </div>
+          </form>
 
           <p className="text-lg md:text-xl text-muted-foreground font-sans max-w-lg mx-auto tracking-wide pt-4">
             Faith-based Streetwear, Decor, & Resources.
